@@ -1,0 +1,170 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/Roboto-VariableFont_wdth,wght.ttf");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/Roboto-Bold.ttf");
+}
+body {
+  font-family: Roboto;
+  margin:0;
+}
+.links{
+    display:flex;
+    gap:20px;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size:16px;
+    font-weight: 250;
+}
+.logo{
+    font-size:24px;
+    font-weight: 700;
+    color:#F9FAF8;
+}
+.top{
+    display:flex;
+    justify-content: space-between;
+    flex-shrink:0;
+    
+}
+.herostats .signup{
+    background-color: #3882F6;
+    color:#F9FAF8;
+    font-weight: 450;
+    padding:10px;
+    border-radius:8px;
+    width:70px;
+    padding-left:30px;
+    margin-top:10px;
+    
+}
+.header{
+    background-color: #1F2937;
+    display:flex;
+    flex-direction: column;
+    padding:15px 150px ;
+    gap: 75px;
+    padding-bottom: 75px;
+    
+}
+.herostats{
+    display:flex;
+    flex-direction: column;
+}
+.herostats .details1{
+    color:#F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+.herostats .details2{
+    color:#F9FAF8;
+    font-size:18px;
+    font-weight: 250;
+}
+.doom-image{
+    width:300px
+}
+.lowerseg{
+    display:flex;
+    gap: 30px;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.infohead .upinf{
+    font-size:36px;
+    color:#1F2937;
+    font-weight: 900;
+    display:flex;
+    justify-content: center;
+}
+.thor,.antman,.cyclops,.spiderman{
+    display:flex;
+    flex-direction: column;
+    width:260px;
+    text-align: center;
+    color: #1F2937;
+    
+
+}
+.thor-image,.spiderman-image,.antman-image,.cyclops-image{
+    width: 260px;
+    border:5px solid blue;
+    border-radius: 10px;
+}
+.doomvictims{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+}
+.infohead{
+    display: flex;
+    flex-direction: column;
+    gap:40px;
+    padding-bottom: 40px;
+}
+.Outmost{
+    display:flex;
+    flex-direction: column;
+    gap:40px;
+}
+.quote{
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+    font-weight: 300px;
+}
+.q{ background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding:40px 350px;
+    gap:20px;
+}
+.quoteby{
+    font-weight: 800;
+    font-size: 24px;
+    padding-left: 600px;
+}
+.form{
+    background-color: #3882F6;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    gap:300px;
+    padding:100px;
+    padding-left: 270px;
+    margin:100px;
+    
+}
+.trailer{
+    
+}
+.callout{
+    color:white;
+    font-weight: 600;
+    font-size:24px;
+}
+.feedback{
+    color:white;
+    font-weight: 400;
+}
+.sub{
+    border: 2px solid white;
+    padding: 10px 45px 10px 45px;
+    border-radius: 10px;
+    color: white;
+}
+.footer{
+    background-color: #1F2937;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
